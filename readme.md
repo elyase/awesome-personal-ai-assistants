@@ -52,6 +52,7 @@ These are always-on, self-hosted AI agents that connect to your existing chat ch
 ## Multi-Agent
 
 - [TinyClaw](https://github.com/jlia0/tinyclaw) - Run multiple teams of AI agents that collaborate with chain execution and fan-out. Discord, WhatsApp, and Telegram channels. Supports both Anthropic Claude and OpenAI Codex. Live TUI dashboard for monitoring agent chains. `Node.js/Bash` ![Stars](https://img.shields.io/github/stars/jlia0/tinyclaw)
+- [life](https://github.com/mattabate/life-distributable) - Self-hosted team of Claude Code agents with roles that hand tasks to each other, on an always-on Mac or Linux computer. iPhone, desktop, and web apps over a private Tailscale VPN; risky actions like sending email wait for approval. `Go` ![Stars](https://img.shields.io/github/stars/mattabate/life-distributable)
 
 ## Bridges & Orchestrators
 

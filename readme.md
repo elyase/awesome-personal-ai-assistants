@@ -52,6 +52,7 @@ These are always-on, self-hosted AI agents that connect to your existing chat ch
 ## Multi-Agent
 
 - [TinyClaw](https://github.com/jlia0/tinyclaw) - Run multiple teams of AI agents that collaborate with chain execution and fan-out. Discord, WhatsApp, and Telegram channels. Supports both Anthropic Claude and OpenAI Codex. Live TUI dashboard for monitoring agent chains. `Node.js/Bash` ![Stars](https://img.shields.io/github/stars/jlia0/tinyclaw)
+- [Openpals](https://github.com/borjasolerme/Openpals) - Self-hosted chat app where every contact is an AI bot with its own memory, skills, automations and connected apps, and bots can hand work to each other. Runs on Claude Code or Codex, on your computer or an always-on server you own. `TypeScript` ![Stars](https://img.shields.io/github/stars/borjasolerme/Openpals)
 
 ## Bridges & Orchestrators
 

@@ -29,6 +29,7 @@ These are always-on, self-hosted AI agents that connect to your existing chat ch
 - [Gaia](https://github.com/theexperiencecompany/gaia) - Proactive personal AI assistant for daily work, inspired by Jarvis. Scheduled automations and integrations for productivity workflows. `TypeScript` ![Stars](https://img.shields.io/github/stars/theexperiencecompany/gaia)
 - [MARVIN](https://github.com/SterlingChin/marvin-template) - Template-based personal AI assistant that connects to the apps you need and handles your day. Easy to fork and customize. `Shell` ![Stars](https://img.shields.io/github/stars/SterlingChin/marvin-template)
 - [personal-ai-assistant](https://github.com/kaymen99/personal-ai-assistant) - Multi-agent assistant connecting to WhatsApp, Slack, or Telegram. Manages emails, schedule, to-dos, messages, and daily research. `Python` ![Stars](https://img.shields.io/github/stars/kaymen99/personal-ai-assistant)
+- [Notchi](https://notch.website/use-cases/menu-bar-ai?utm_source=awesome-personal-ai-assistants&utm_medium=listing&utm_campaign=evergreen) - Local-first personal AI in the Mac notch and menu bar, with memory, reminders, web search, and 50+ connectors including Gmail, Calendar, Slack, Notion, and GitHub in one conversation. Chats stay on your Mac with no account; use managed models or bring your own key (inference runs via the chosen model provider, not offline). MIT-licensed and open source.
 
 ## Lightweight
 

@@ -29,6 +29,7 @@ These are always-on, self-hosted AI agents that connect to your existing chat ch
 - [Gaia](https://github.com/theexperiencecompany/gaia) - Proactive personal AI assistant for daily work, inspired by Jarvis. Scheduled automations and integrations for productivity workflows. `TypeScript` ![Stars](https://img.shields.io/github/stars/theexperiencecompany/gaia)
 - [MARVIN](https://github.com/SterlingChin/marvin-template) - Template-based personal AI assistant that connects to the apps you need and handles your day. Easy to fork and customize. `Shell` ![Stars](https://img.shields.io/github/stars/SterlingChin/marvin-template)
 - [personal-ai-assistant](https://github.com/kaymen99/personal-ai-assistant) - Multi-agent assistant connecting to WhatsApp, Slack, or Telegram. Manages emails, schedule, to-dos, messages, and daily research. `Python` ![Stars](https://img.shields.io/github/stars/kaymen99/personal-ai-assistant)
+- [Siming](https://github.com/kouyichi/siming) - Local-first, deterministic personal agent daemon and cross-agent task continuity OS built on Python and SQLite. Features conditional deferral across coding agents via git worktrees, night-owl attention governance, code-gated approval cards, and a local web control tower. `Python` ![Stars](https://img.shields.io/github/stars/kouyichi/siming)
 
 ## Lightweight
 
@@ -98,6 +99,7 @@ These are always-on, self-hosted AI agents that connect to your existing chat ch
 | nanobot | Python | 6+ | Built-in | No | Yes | No |
 | moltis | Rust | Web, Telegram, API | Long-term | Sandbox | Yes | No |
 | Sentient | Python | Multi | Built-in | No | Yes | No |
+| Siming | Python | QQ, Feishu, CLI, Web | SQLite + Obsidian Wiki | Worktrees | Yes | Multi-runtime |
 | NanoClaw | TypeScript | WhatsApp | Per-group | Container | Anthropic | Swarms |
 | Clawlet | Go | CLI | Semantic (SQLite) | No | Yes | No |
 | Picobot | Go | Telegram | Persistent | Docker | Via OpenRouter | No |

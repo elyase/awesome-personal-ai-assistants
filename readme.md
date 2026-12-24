@@ -40,6 +40,8 @@ These are always-on, self-hosted AI agents that connect to your existing chat ch
 - [lettabot](https://github.com/letta-ai/lettabot) - Personal AI assistant that remembers everything across Telegram, Slack, WhatsApp, and Signal. Built on Letta's persistent memory engine. `TypeScript` ![Stars](https://img.shields.io/github/stars/letta-ai/lettabot)
 - [rho](https://github.com/mikeyobrien/rho) - Always-on AI agent that stays running, remembers across sessions, and checks in on its own. Runs on macOS, Linux, and Android (Termux). Built on pi. `TypeScript` ![Stars](https://img.shields.io/github/stars/mikeyobrien/rho)
 
+- [NOIR AI](https://github.com/sksjnoiratelier-a11y/noir-ai) - Free, local-first personal AI running a quantized Qwen3-4B on your own machine, with long-term semantic memory, self-learning loop, tool execution, voice and vision, and a web UI. `Python` ![Stars](https://img.shields.io/github/stars/sksjnoiratelier-a11y/noir-ai)
+
 ## Bare Metal
 
 - [MimiClaw](https://github.com/memovai/mimiclaw) - Run OpenClaw on a $5 chip with no OS, no Node.js, no Linux. Bare-metal C implementation with local-first memory. Portable, shareable, and privacy-first. `C` ![Stars](https://img.shields.io/github/stars/memovai/mimiclaw)
